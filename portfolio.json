@@ -58,13 +58,6 @@
       "hue": 150,
       "texte": "Un livre-jeu dont *vous* êtes le héros : feuille d'aventure (habileté, endurance, chance), jets de dés, combats au tour par tour et sections numérotées à travers les Marais de Silure. Arrache le Sceptre Noir au sorcier Malgar — plusieurs fins t'attendent."
     },
-    "adx": {
-      "masque": true,
-      "titre": "Vendre avec l'IA",
-      "cat": "outil",
-      "hue": 28,
-      "texte": "Une veille triée sur la pub, la créa et l'affiliation faites avec l'IA : pour chaque vidéo ou post, l'idée, les gestes à faire aujourd'hui et ce que la source a à vendre. Avec des recettes pas à pas et un atelier pour écrire un post affilié."
-    },
     "joypad-test": {
       "masque": true,
       "titre": "Test de la manette",
@@ -90,19 +83,6 @@
       "cat": "divers",
       "hue": 30,
       "texte": "De petits films dessinés entièrement en code, narrés par une voix de synthèse locale : *Philo en chaussettes*, sept idées de philosophie expliquées en une minute (le bateau de Thésée, la caverne de Platon, l'âne de Buridan, Achille et la tortue, le dilemme du tramway, la chambre chinoise, le paradoxe du tas), et *La Migration des chaussettes*, un faux documentaire animalier."
-    },
-    "fisc": {
-      "masque": true,
-      "titre": "Atlas des conventions fiscales",
-      "cat": "outil",
-      "hue": 222,
-      "texte": "Les 125 conventions fiscales de la France sur une carte, et un simulateur qui suit la logique de la convention : jours passés dans chaque pays, famille, revenus, puis où l'on est résident et quel pays impose quoi. Et *Passeport Remote*, la stratégie fiscale du dev full remote."
-    },
-    "affiliation": {
-      "masque": true,
-      "cat": "outil",
-      "hue": 45,
-      "texte": "L'affiliation expliquée aux débutants : comment ça marche, les réseaux, les premières campagnes et les pièges à éviter, pas à pas."
     },
     "auto": {
       "masque": true,
@@ -276,20 +256,6 @@
       "hue": 48,
       "texte": "Une cartographie des métiers à parcourir, compilée en une seule page à partir de ses données sources."
     },
-    "wallet-compare": {
-      "masque": true,
-      "titre": "wallet-compare",
-      "cat": "outil",
-      "hue": 34,
-      "texte": "État des lieux de l'auto-détention de crypto-actifs, et dossier sécurité des wallets matériels : 19 appareils notés, incidents documentés, sources en lien."
-    },
-    "backtests": {
-      "masque": true,
-      "titre": "HODL vs RANGE",
-      "cat": "outil",
-      "hue": 205,
-      "texte": "30 actifs (crypto, indices, actions, métaux, matières premières) : 10 000 $ placés début 2020, gardés ou répartis avec des dollars selon un range fixé ce jour-là. Une page par actif, tous les paramètres réglables."
-    },
     "userscripts": {
       "masque": true,
       "titre": "Userscripts",
@@ -330,13 +296,6 @@
       "cat": "vitrine",
       "hue": 10,
       "texte": "Site vitrine d'un kiosque-pizzeria du Sécheron, à Genève : carte des pizzas, épicerie de quartier, horaires, motion design."
-    },
-    "abadie": {
-      "masque": true,
-      "titre": "Méthode value à l'épreuve",
-      "cat": "outil",
-      "hue": 210,
-      "texte": "Backtests d'une méthode d'investissement value : portefeuilles rejoués depuis 2016 et signaux de cycle testés sur 49 ans de S&P 500."
     },
     "menage": {
       "masque": true,

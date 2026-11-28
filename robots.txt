@@ -8,11 +8,6 @@ Allow: /
 # les pages portent également une balise <meta name="robots" content="noindex">.
 Disallow: /flat/
 
-# Dossier documentaire sur l'auto-détention de crypto-actifs : publié pour être
-# lu par ceux à qui on donne le lien, pas pour être référencé. Même traitement
-# que ci-dessus (robots.txt + meta noindex sur chaque page).
-Disallow: /wallet-compare/
-
 # Site vitrine d'un commerce en pré-production : pas encore référencé, il le
 # sera sur son propre domaine. Même traitement (robots.txt + meta noindex).
 Disallow: /pizzeria105/
@@ -20,11 +15,3 @@ Disallow: /pizzeria105/
 # Checklist de ménage de l'appartement : destinée à la personne qui fait le
 # ménage, pas au grand public. Même traitement (robots.txt + meta noindex).
 Disallow: /menage/
-
-# Backtests d'une méthode d'investissement payante (Loïc Abadie) : à lire sur
-# lien, pas à référencer. Même traitement (robots.txt + meta noindex).
-Disallow: /abadie/
-
-# Veille personnelle sur la pub et la vente avec l'IA : à lire sur lien, pas à
-# référencer. Même traitement (robots.txt + meta noindex).
-Disallow: /adx/

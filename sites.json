@@ -17,18 +17,6 @@
   ],
   "sites": [
     {
-      "path": "abadie",
-      "repo": "grafmik/abadie",
-      "ref": "main",
-      "output": "public"
-    },
-    {
-      "path": "adx",
-      "repo": "grafmik/adx",
-      "ref": "main",
-      "exclude": ["README.md", "CLAUDE.md", "build.py", "scripts", "data/*.json"]
-    },
-    {
       "path": "baston",
       "repo": "grafmik/baston",
       "ref": "main",
@@ -39,12 +27,6 @@
       "repo": "grafmik/beatemall",
       "ref": "main",
       "exclude": ["README.md", "package.json", "tests", "server", ".gitignore"]
-    },
-    {
-      "path": "fisc",
-      "repo": "grafmik/fisc",
-      "ref": "main",
-      "exclude": ["README.md"]
     },
     {
       "path": "cyber-nepia",
@@ -179,18 +161,6 @@
       "exclude": ["README.md", "package.json", "tools"]
     },
     {
-      "path": "wallet-compare",
-      "repo": "grafmik/wallet-compare",
-      "ref": "main",
-      "exclude": ["README.md", "BILAN.md", "build.py", "build_securite.py"]
-    },
-    {
-      "path": "backtests",
-      "repo": "grafmik/backtests",
-      "ref": "main",
-      "exclude": ["README.md", "backtest.py", "actifs.py", "build.py", "page.html", "pyproject.toml", "uv.lock", "tests"]
-    },
-    {
       "path": "roaming",
       "repo": "grafmik/roaming",
       "ref": "main",
@@ -236,12 +206,6 @@
       "repo": "grafmik/marilyn",
       "ref": "main",
       "output": "site"
-    },
-    {
-      "path": "affiliation",
-      "repo": "grafmik/affiliation",
-      "ref": "main",
-      "exclude": ["README.md"]
     },
     {
       "path": "iq-by-claude",
