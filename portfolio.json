@@ -326,14 +326,6 @@
       "hue": 60,
       "texte": "Une page, une bannière qui défile, une androïde. Le petit tract du studio sur l'intelligence artificielle."
     },
-    "podcastplayer": {
-      "masque": true,
-      "url": "https://podcasts.9mp.org/podcastplayer/",
-      "titre": "Lecteur de podcast",
-      "cat": "app",
-      "hue": 280,
-      "texte": "Lecteur HTML5 en une page : reprise de lecture, épisodes écoutés, flux marcbluersky par défaut ou n'importe quel RSS via ?feed=."
-    },
     "fdroid": {
       "masque": true,
       "url": "https://fdroid.9mp.org/fdroid/repo/",
