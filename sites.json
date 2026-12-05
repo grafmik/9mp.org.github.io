@@ -245,6 +245,12 @@
       "ref": "main",
       "build": "python3 tools/build-9mp.py",
       "output": "dist"
+    },
+    {
+      "path": "assetarena",
+      "repo": "grafmik/assetarena",
+      "ref": "main",
+      "exclude": ["README.md", "scripts"]
     }
   ]
 }

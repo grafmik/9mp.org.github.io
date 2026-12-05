@@ -39,7 +39,7 @@
     "— rien à déclarer ici."
   ],
 
-  "ordre": ["jobs", "zero-latency", "immomap", "damgod", "devilcrunch", "animations-2d", "marilyn", "killer-kombat", "rage-in-the-city-2", "ultraroad", "rewind-raid", "beatemall", "shmups/opus5.5", "shmups/clauded", "baston",
+  "ordre": ["jobs", "zero-latency", "immomap", "assetarena", "damgod", "devilcrunch", "animations-2d", "marilyn", "killer-kombat", "rage-in-the-city-2", "ultraroad", "rewind-raid", "beatemall", "shmups/opus5.5", "shmups/clauded", "baston",
             "shmups/deepseek4", "shmups/gemma", "shmups"],
 
   "categories": [
@@ -363,6 +363,12 @@
       "cat": "divers",
       "hue": 42,
       "texte": "Une carte ESP32 à 15 € cache une radio logicielle : 80 MHz de la bande 2,4 GHz d'un coup. Mode d'emploi depuis le navigateur, lexique du débutant, et ce que les bidouilleurs en ont fait en huit semaines, de la vidéo de drone à la télé numérique."
+    },
+    "assetarena": {
+      "titre": "AssetArena",
+      "cat": "outil",
+      "hue": 199,
+      "texte": "Tous les actifs les uns contre les autres : cryptos, devises, or, indices, actions. Chaque case du tableau cote l'actif de la ligne dans celui de la colonne ; un clic zoome sur son graphique détaillé. Cours de clôture mis à jour chaque soir."
     }
   }
 }

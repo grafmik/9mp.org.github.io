@@ -222,6 +222,19 @@ const RECETTES = {
     },
   },
 
+  // la matrice sans un chiffre : les mini-courbes et les teintes de hausse et de baisse
+  assetarena: {
+    dpr: 2, viewport: { width: 1280, height: 800 },
+    async play(h) {
+      await h.until(() => document.querySelectorAll("#matrix canvas").length > 20);
+      await h.wait(800);
+      await h.css("#matrix-wrap *{color:transparent!important;text-shadow:none!important}" +
+        "#matrix-wrap svg,.ad::before,.hcell .tick::before{visibility:hidden!important}");
+    },
+    element: "#matrix-wrap",
+    crop: [0.11, 0.08, 0.89, 0.92],              // sans la ligne et la colonne d'en-tête
+  },
+
   tetris: {
     dpr: 2, viewport: { width: 640, height: 1000 },
     async play(h) {
