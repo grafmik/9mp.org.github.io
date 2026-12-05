@@ -228,11 +228,13 @@ const RECETTES = {
     async play(h) {
       await h.until(() => document.querySelectorAll("#matrix canvas").length > 20);
       await h.wait(800);
+      await h.until(() => [...document.querySelectorAll(".cell.asset .vig")].every((v) => getComputedStyle(v).backgroundImage.includes(".webp")));
+      await h.wait(1200);                          // vignettes Midjourney de la diagonale chargées
       await h.css("#matrix-wrap *{color:transparent!important;text-shadow:none!important}" +
-        "#matrix-wrap svg,.ad::before,.hcell .tick::before{visibility:hidden!important}");
+        "#matrix-wrap svg,.cell.asset .a-tick::before{visibility:hidden!important}");
     },
     element: "#matrix-wrap",
-    crop: [0.11, 0.08, 0.89, 0.92],              // sans la ligne et la colonne d'en-tête
+    crop: [0.05, 0, 0.95, 1],                    // pas d'en-têtes : la diagonale illustrée sert de repère
   },
 
   tetris: {
