@@ -369,6 +369,14 @@
       "cat": "outil",
       "hue": 199,
       "texte": "Tous les actifs les uns contre les autres : cryptos, devises, or, indices, actions. Chaque case du tableau cote l'actif de la ligne dans celui de la colonne ; un clic zoome sur son graphique détaillé. Cours de clôture mis à jour chaque soir."
+    },
+    "helium": {
+      "masque": true,
+      "url": "https://helium.9mp.org/",
+      "titre": "helium",
+      "cat": "outil",
+      "hue": 265,
+      "texte": "Mesurer la demande d'un produit sur amazon.com avant de le vendre : un script lit les recherches et les fiches qu'on ouvre, estime les ventes de chaque produit à partir des badges « bought in past month » et du rang de ventes, puis classe les niches. Outil privé, sur jeton."
     }
   }
 }
