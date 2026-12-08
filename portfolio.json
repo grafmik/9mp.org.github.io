@@ -377,6 +377,13 @@
       "cat": "outil",
       "hue": 265,
       "texte": "Mesurer la demande d'un produit sur amazon.com avant de le vendre : un script lit les recherches et les fiches qu'on ouvre, estime les ventes de chaque produit à partir des badges « bought in past month » et du rang de ventes, puis classe les niches. Outil privé, sur jeton."
+    },
+    "tablette": {
+      "masque": true,
+      "titre": "Tablette Windows 20 pouces",
+      "cat": "divers",
+      "hue": 155,
+      "texte": "Une tablette Windows de 20 pouces sous 1,2 kg a-t-elle du sens en 2026 ? Étude illustrée : marché, format A3, simulateur de poids, pour et contre, prix, histoire des tablettes géantes, fiche technique et verdict."
     }
   }
 }

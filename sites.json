@@ -251,6 +251,12 @@
       "repo": "grafmik/assetarena",
       "ref": "main",
       "exclude": ["README.md", "scripts"]
+    },
+    {
+      "path": "tablette",
+      "repo": "grafmik/tablette",
+      "ref": "main",
+      "output": "site"
     }
   ]
 }
