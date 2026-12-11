@@ -92,13 +92,6 @@
       "hue": 265,
       "texte": "Un annuaire de cas d'usage réels d'agents IA, en français : chacun avec sa source et le prompt pour le refaire. Une lettre gratuite chaque lundi."
     },
-    "iq-by-claude": {
-      "masque": true,
-      "titre": "Test de QI",
-      "cat": "app",
-      "hue": 190,
-      "texte": "Un test de QI en ligne, multilingue, avec paiement : questions chronométrées, puis score et profil détaillé."
-    },
     "devilcrunch": {
       "titre": "Devil Crunch",
       "cat": "jeu",
