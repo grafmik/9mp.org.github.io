@@ -178,13 +178,6 @@
       "hue": 358,
       "texte": "Clip musical : Shyrka, l'IA de bord, a pris le visage de Pénélope. Le jour elle tisse la route, la nuit elle la défait, parce que le voyage, c'est le produit. Chanson Suno, plans animés Wan, typographie calée sur le beat."
     },
-    "clipanime": {
-      "masque": true,
-      "titre": "Dessins qui bougent",
-      "cat": "divers",
-      "hue": 8,
-      "texte": "Un folioscope de 61 dessins au crayon, puis quatre saisons en *anime* sous un arbre : cinq images-clés et, entre chaque paire, la vidéo qui passe de l'une à l'autre. Images animaPencil XL et Qwen-Image-Edit, mouvements Wan 2.2, tout calculé sur mik-pc."
-    },
     "soi-6-starship": {
       "masque": true,
       "titre": "SOI 6 STARSHIP",
@@ -349,13 +342,6 @@
       "cat": "outil",
       "hue": 24,
       "texte": "Une bubble map des marchés Polymarket : les plus gros holders en bulles, reliés quand leurs wallets se sont échangé des fonds sur Polygon. Les clusters trahissent les wallets tenus par une même main."
-    },
-    "esp32": {
-      "masque": true,
-      "titre": "La radio cachée de l'ESP32",
-      "cat": "divers",
-      "hue": 42,
-      "texte": "Une carte ESP32 à 15 € cache une radio logicielle : 80 MHz de la bande 2,4 GHz d'un coup. Mode d'emploi depuis le navigateur, lexique du débutant, et ce que les bidouilleurs en ont fait en huit semaines, de la vidéo de drone à la télé numérique."
     },
     "assetarena": {
       "titre": "AssetArena",
