@@ -377,6 +377,12 @@
       "cat": "divers",
       "hue": 155,
       "texte": "Une tablette Windows de 20 pouces sous 1,2 kg a-t-elle du sens en 2026 ? Étude illustrée : marché, format A3, simulateur de poids, pour et contre, prix, histoire des tablettes géantes, fiche technique et verdict."
+    },
+    "local-audio-gen": {
+      "titre": "ACE Music contre YuE2",
+      "cat": "divers",
+      "hue": 22,
+      "texte": "Deux générateurs de chansons qui tournent en local, sur la même carte graphique : vingt chansons chacun, mêmes paroles et même description. Écoute côte à côte ou *à l'aveugle*, vitesse, paroles intelligibles et qualité estimée."
     }
   }
 }

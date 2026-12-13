@@ -327,6 +327,18 @@ const RECETTES = {
     element: "#scope",
     crop: [0, 0, 1, 1],
   },
+
+  // les haltères orange (ACE) et bleus (YuE2) du premier graphique, sans un mot
+  "local-audio-gen": {
+    dpr: 2, viewport: { width: 1100, height: 900 },
+    async play(h) {
+      await h.css(".chart svg text{visibility:hidden!important}");
+      await h.js(() => document.querySelector("#charts .chart svg").scrollIntoView({ block: "center" }));
+      await h.wait(300);
+    },
+    element: "#charts .chart svg",
+    crop: [0.44, 0, 0.56, 1],                     // de 1 × à 3 × : là où sont les points
+  },
 };
 
 // -------------------------------------------------------------- outils --
