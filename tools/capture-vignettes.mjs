@@ -316,16 +316,15 @@ const RECETTES = {
     crop: [0.02, 0, 0.96, 0.95],                // le monde, recadré en 16:10 au centre
   },
 
-  // les haltères orange (ACE) et bleus (YuE2) du premier graphique, sans un mot
+  // les deux vinyles de l'affiche (orange ACE, bleu YuE2) et leurs halos, sans un mot
   "local-audio-gen": {
-    dpr: 2, viewport: { width: 1100, height: 900 },
+    dpr: 2, viewport: { width: 1280, height: 800 },
     async play(h) {
-      await h.css(".chart svg text{visibility:hidden!important}");
-      await h.js(() => document.querySelector("#charts .chart svg").scrollIntoView({ block: "center" }));
-      await h.wait(300);
+      await h.css(".hero-in>div:first-child,.label b,.label span,.bar{visibility:hidden!important}");
+      await h.wait(400);
     },
-    element: "#charts .chart svg",
-    crop: [0.44, 0, 0.56, 1],                     // de 1 × à 3 × : là où sont les points
+    element: ".hero",
+    crop: [0.46, 0.04, 0.54, 0.92],
   },
 };
 
