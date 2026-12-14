@@ -316,16 +316,6 @@ const RECETTES = {
     crop: [0.02, 0, 0.96, 0.95],                // le monde, recadré en 16:10 au centre
   },
 
-  // les deux vinyles de l'affiche (orange ACE, bleu YuE2) et leurs halos, sans un mot
-  "local-audio-gen": {
-    dpr: 2, viewport: { width: 1280, height: 800 },
-    async play(h) {
-      await h.css(".hero-in>div:first-child,.label b,.label span,.bar{visibility:hidden!important}");
-      await h.wait(400);
-    },
-    element: ".hero",
-    crop: [0.46, 0.04, 0.54, 0.92],
-  },
 };
 
 // -------------------------------------------------------------- outils --

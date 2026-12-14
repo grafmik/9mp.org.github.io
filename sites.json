@@ -236,13 +236,6 @@
       "repo": "grafmik/tablette",
       "ref": "main",
       "output": "site"
-    },
-    {
-      "path": "local-audio-gen",
-      "repo": "grafmik/local-audio-gen",
-      "ref": "main",
-      "output": "docs",
-      "exclude": ["audio"]
     }
   ]
 }
