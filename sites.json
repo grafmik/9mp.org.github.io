@@ -115,7 +115,7 @@
       "path": "menage",
       "repo": "grafmik/menage",
       "ref": "main",
-      "exclude": ["README.md"]
+      "exclude": ["README.md", "backend"]
     },
     {
       "path": "pizzeria105",
