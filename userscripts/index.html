@@ -14,7 +14,7 @@
 <body>
 <header>
   <a class="logo" href="/">9<b>M</b>P</a>
-  <nav><a href="./" aria-current="page">Userscripts</a><a href="#avant">Installer</a><a href="#maj">Mises à jour</a></nav>
+  <nav><a href="./" aria-current="page">Userscripts</a><a href="#extension">Extension</a><a href="#avant">Installer</a><a href="#maj">Mises à jour</a></nav>
 </header>
 <main>
 <h1 class="us">Userscripts</h1>
@@ -73,6 +73,15 @@
   <a class="dl" href="https://github.com/grafmik/monkeyscripts/raw/refs/heads/main/video-speed-controller-bigger-font/video-speed-controller-bigger-font.user.js">Installer</a><a class="doc" href="https://github.com/grafmik/monkeyscripts/tree/main/video-speed-controller-bigger-font">Mode d'emploi</a>
 </section>
 
+<h2 id="extension">Extension Firefox</h2>
+
+<section class="s" data-u="https://raw.githubusercontent.com/grafmik/Speeder/main/updates.json">
+  <h3>MikSpeeder</h3>
+  <p class="ou"><span>Firefox · tous les sites</span><span class="v"></span></p>
+  <p>Accélère, ralentit, avance et recule n'importe quelle vidéo au clavier (<kbd>S</kbd> / <kbd>D</kbd> pour la vitesse, <kbd>Z</kbd> / <kbd>X</kbd> pour reculer et avancer). C'est <a href="https://github.com/SoPat712/Speeder">Speeder</a>, corrigé pour TikTok, où l'image se figeait pendant que le son continuait. Ce n'est pas un script : Firefox l'installe directement, sans Violentmonkey, et le met à jour tout seul. Désactiver Speeder s'il est déjà installé.</p>
+  <a class="dl" href="https://github.com/grafmik/Speeder/releases/download/v6.1.1.1/mikspeeder-6.1.1.1.xpi">Installer</a><a class="doc" href="https://github.com/grafmik/Speeder">Code source</a>
+</section>
+
 <h2 id="avant">Avant d'installer</h2>
 <ol>
 <li>Installer l'extension <strong>Violentmonkey</strong> : <a href="https://chromewebstore.google.com/detail/violentmonkey/jinjaccalgkegednnccohejagnlnfdag">Chrome</a>, <a href="https://addons.mozilla.org/fr/firefox/addon/violentmonkey/">Firefox</a>, <a href="https://microsoftedge.microsoft.com/addons/detail/violentmonkey/eeagobfjdenkkddmbclomhiblgggliao">Edge</a>. Tampermonkey marche aussi.</li>
@@ -98,6 +107,17 @@ for (const s of document.querySelectorAll(".s[data-f]")) {
     .then((t) => {
       const m = t.match(/^\/\/ @version\s+(\S+)/m);
       if (m) s.querySelector(".v").textContent = "version " + m[1];
+    })
+    .catch(() => {});
+}
+// L'extension : version et lien lus dans son updates.json, comme Firefox le fait pour la mettre à jour.
+for (const s of document.querySelectorAll(".s[data-u]")) {
+  fetch(s.dataset.u)
+    .then((r) => r.ok ? r.json() : Promise.reject(r.status))
+    .then((j) => {
+      const u = Object.values(j.addons)[0].updates.at(-1);
+      s.querySelector(".v").textContent = "version " + u.version;
+      s.querySelector(".dl").href = u.update_link;
     })
     .catch(() => {});
 }
