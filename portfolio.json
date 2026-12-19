@@ -51,6 +51,12 @@
   ],
 
   "projets": {
+    "badminton": {
+      "titre": "Badminton en simple",
+      "cat": "divers",
+      "hue": 150,
+      "texte": "Les règles du badminton en simple, dessinées : un terrain interactif montre qui sert, d'où, et où le volant doit tomber. Clique sur le terrain pour savoir si c'est bon ou faute ; le filet, le service à 1,15 m et le comptage des points sont illustrés."
+    },
     "sceptre-noir": {
       "masque": true,
       "titre": "Le Sceptre Noir",
