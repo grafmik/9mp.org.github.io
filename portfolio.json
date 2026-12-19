@@ -51,12 +51,6 @@
   ],
 
   "projets": {
-    "badminton": {
-      "titre": "Règles du badminton",
-      "cat": "divers",
-      "hue": 150,
-      "texte": "Les règles du badminton en simple et en double, dessinées : un terrain interactif montre qui sert, d'où, et où le volant doit tomber, rotation des serveurs du double comprise. Clique sur le terrain pour savoir si c'est bon ou faute ; le filet, le service à 1,15 m et le comptage des points sont illustrés."
-    },
     "sceptre-noir": {
       "masque": true,
       "titre": "Le Sceptre Noir",
