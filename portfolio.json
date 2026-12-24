@@ -283,6 +283,13 @@
       "hue": 10,
       "texte": "Site vitrine d'un kiosque-pizzeria du Sécheron, à Genève : carte des pizzas, épicerie de quartier, horaires, motion design."
     },
+    "humanpet": {
+      "masque": true,
+      "titre": "Humanpet",
+      "cat": "app",
+      "hue": 222,
+      "texte": "App Android pour suivre ses repas, ses pas, ses journées et ses exercices. Page d'accueil et confidentialité pour l'écran de consentement Google."
+    },
     "menage": {
       "masque": true,
       "tiroir": true,

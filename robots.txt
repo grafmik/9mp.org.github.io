@@ -15,3 +15,8 @@ Disallow: /pizzeria105/
 # Checklist de ménage de l'appartement : destinée à la personne qui fait le
 # ménage, pas au grand public. Même traitement (robots.txt + meta noindex).
 Disallow: /menage/
+
+# Page d'accueil et politique de confidentialité de l'app Android Humanpet :
+# exigées par l'écran de consentement Google (sauvegarde Drive), pas faites
+# pour être référencées. Même traitement (robots.txt + meta noindex).
+Disallow: /humanpet/

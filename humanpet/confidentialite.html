@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Confidentialité — Humanpet</title>
+<meta name="description" content="Politique de confidentialité de Humanpet : ce qui reste sur le téléphone, ce qui en sort et pourquoi.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0a0a0b">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232d4a8a'/%3E%3Cpath d='M7 15h18a9 9 0 0 1-18 0z' fill='%23f4f1ea'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="logo" href="/">9<b>M</b>P</a>
+  <nav><a href="./">Humanpet</a><a href="confidentialite.html" aria-current="page">Confidentialité</a></nav>
+</header>
+<main>
+<h1 class="long">Confidentialité</h1>
+<p class="lead">Humanpet n'a ni compte, ni serveur, ni statistiques, ni publicité. Personne d'autre que toi ne reçoit tes données, sauf les services que tu choisis d'utiliser, décrits ci-dessous.</p>
+<p class="maj">Politique de l'app Android Humanpet (<code>com.grafmik.humanpet</code>), mise à jour le 24 décembre 2026.</p>
+
+<h2>Ce qui reste sur le téléphone</h2>
+<p>Tes repas, ton journal (humeurs, activités, notes, photos, objectifs), tes pas, tes exercices et tes réglages vivent dans l'app, sur ton téléphone. La sauvegarde automatique d'Android est désactivée pour Humanpet : rien ne part dans une sauvegarde système.</p>
+<p>Avant de remplacer tes données par une sauvegarde, Humanpet garde sur le téléphone une copie de sécurité des données actuelles (les cinq dernières).</p>
+<p>Désinstaller l'app efface tout ce qu'elle a sur le téléphone.</p>
+
+<h2>Ce qui en sort, et seulement quand tu t'en sers</h2>
+<ul>
+<li><strong>Open Food Facts.</strong> Quand tu scannes ou saisis un code-barres, ce code est envoyé à <a href="https://world.openfoodfacts.org">Open Food Facts</a> pour récupérer la fiche du produit, avec le nom et la version de l'app.</li>
+<li><strong>L'IA de ton choix.</strong> Quand tu décris un repas ou que tu en prends une photo, le texte ou la photo est envoyé au fournisseur réglé dans l'app, avec <strong>ta</strong> clé d'API, et relève de ses propres conditions. Le journal, les pas et les exercices ne lui sont jamais envoyés.</li>
+<li><strong>Le micro.</strong> Ce que tu dis après avoir touché le bouton micro est confié à la reconnaissance vocale du téléphone, souvent celle de Google, qui peut passer par ses serveurs.</li>
+<li><strong>Google Drive, si tu l'actives.</strong> Voir la section suivante.</li>
+</ul>
+<p>La lecture des codes-barres (ML Kit de Google) se fait sur le téléphone, et ses statistiques d'usage sont coupées.</p>
+
+<h2>Google Drive</h2>
+<p>Les deux sauvegardes Drive sont facultatives et s'activent séparément dans les paramètres. Humanpet demande alors l'autorisation <code>drive.file</code> : elle ne voit <strong>que les fichiers qu'elle a créés</strong>, jamais le reste de ton Drive.</p>
+<ul>
+<li><strong>Dossier « Humanpet »</strong> : ton journal avec ses photos et ses sons, tes pas, tes exercices et leurs réglages.</li>
+<li><strong>Dossier « Bouffe »</strong> (l'ancien nom de la page Repas) : tes repas, tes fiches d'aliments, tes objectifs et tes réglages.</li>
+</ul>
+<p>Chacun garde aussi une copie datée par mois. Ces fichiers ne sont pas chiffrés par l'app : qui a accès à ton Drive peut les lire. Ta clé d'API d'IA n'y figure jamais. L'adresse de ton compte Google est seulement affichée dans l'app, pour savoir où va la sauvegarde.</p>
+<p>Ces données ne servent qu'à sauvegarder et à restaurer. Elles ne sont ni transmises à quelqu'un d'autre, ni utilisées pour de la publicité, ni pour entraîner un modèle d'IA. L'usage que Humanpet fait des informations reçues des API Google respecte la <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, y compris ses exigences d'usage limité (<i lang="en">Limited Use</i>).</p>
+<p>Pour arrêter : « Arrêter » ou « Déconnecter » dans la carte Sauvegarde, ou retire l'accès de l'app sur <a href="https://myaccount.google.com/connections">myaccount.google.com</a>. Les fichiers déjà envoyés restent dans ton Drive jusqu'à ce que tu supprimes ces dossiers.</p>
+
+<h2>Export</h2>
+<p>Les exports (JSON pour les repas, <code>.daylio</code> pour le journal) te laissent choisir où envoyer le fichier, avec le menu de partage d'Android. Ce qu'il devient dépend de l'app que tu choisis.</p>
+
+<h2>Changements</h2>
+<p>Si l'app se met à traiter tes données autrement, cette page change avec elle, et sa date de mise à jour aussi.</p>
+</main>
+</body>
+</html>
