@@ -34,6 +34,27 @@ field() {
   jq -r --argjson i "$1" --arg k "$2" '.sites[$i][$k] // empty' "$MANIFEST"
 }
 
+# Un transfert qui se fige ne rend jamais la main à git : le 2026-12-25, un clone
+# arrêté à 7 Ko de la fin a bloqué le build 1 h avant d'échouer. Sous 1 Ko/s
+# pendant 60 s, git abandonne, et clone_repo recommence. (HTTPS seulement, donc
+# la CI : ces variables n'ont pas d'effet en SSH.)
+export GIT_HTTP_LOW_SPEED_LIMIT=1000 GIT_HTTP_LOW_SPEED_TIME=60
+
+# clone_repo <ref> <url> <dossier> — trois essais, pour passer une coupure réseau
+clone_repo() {
+  local try=1
+  until git clone --quiet --depth 1 --branch "$1" "$2" "$3"; do
+    if [ "$try" -ge 3 ]; then
+      echo "✗ clone impossible après $try essais" >&2
+      return 1
+    fi
+    echo "  clone raté (essai $try/3), nouvel essai…" >&2
+    rm -rf "$3"
+    sleep $((try * 5))
+    try=$((try + 1))
+  done
+}
+
 nsites="$(jq '.sites | length' "$MANIFEST")"
 
 # ------------------------------------------------------------- contenu local --
@@ -77,7 +98,7 @@ while [ "$i" -lt "$nsites" ]; do
   fi
 
   src="$WORK/$(printf '%s' "$path" | tr '/' '_')"
-  git clone --quiet --depth 1 --branch "$ref" "$url" "$src"
+  clone_repo "$ref" "$url" "$src"
 
   if [ -n "$build" ]; then
     ( cd "$src" && eval "$build" )

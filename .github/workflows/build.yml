@@ -23,6 +23,8 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-latest
+    # Un build normal prend 4 à 6 minutes
+    timeout-minutes: 25
     steps:
       - name: Origine du déclenchement
         if: github.event_name == 'repository_dispatch'
