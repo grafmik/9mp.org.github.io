@@ -298,14 +298,6 @@
       "hue": 150,
       "texte": "Checklist et notice pour chaque séance de ménage de l'appartement : tâches à cocher, réglages des machines, récapitulatif des dépenses."
     },
-    "thai": {
-      "masque": true,
-      "tiroir": true,
-      "titre": "Carnet de route",
-      "cat": "vitrine",
-      "hue": 35,
-      "texte": "Le carnet du voyage en Asie : étapes, choses à régler, visites et tables, plus les guides de la Chine et du Laos."
-    },
     "flat": {
       "masque": true,
       "tiroir": true,

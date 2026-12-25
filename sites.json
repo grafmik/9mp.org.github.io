@@ -118,12 +118,6 @@
       "exclude": ["README.md", "backend"]
     },
     {
-      "path": "thai",
-      "repo": "grafmik/thai-temp",
-      "ref": "main",
-      "exclude": ["README.md"]
-    },
-    {
       "path": "pizzeria105",
       "repo": "grafmik/pizzeria105",
       "ref": "main",
