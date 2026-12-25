@@ -19,7 +19,7 @@
 <main>
 <h1 class="long">Confidentialité</h1>
 <p class="lead">Humanpet n'a ni compte, ni serveur, ni statistiques, ni publicité. Personne d'autre que toi ne reçoit tes données, sauf les services que tu choisis d'utiliser, décrits ci-dessous.</p>
-<p class="maj">Politique de l'app Android Humanpet (<code>com.grafmik.humanpet</code>), mise à jour le 25 décembre 2026.</p>
+<p class="maj">Politique de Humanpet (<code>com.grafmik.humanpet</code>), l'app Android et l'app Mac, mise à jour le 25 décembre 2026.</p>
 
 <h2>Ce qui reste sur le téléphone</h2>
 <p>Tes repas, ton journal (humeurs, activités, notes, photos, villes, objectifs), tes pas, tes exercices et tes réglages vivent dans l'app, sur ton téléphone. La sauvegarde automatique d'Android est désactivée pour Humanpet : rien ne part dans une sauvegarde système.</p>
@@ -37,15 +37,16 @@
 <p>La lecture des codes-barres (ML Kit de Google) se fait sur le téléphone, et ses statistiques d'usage sont coupées.</p>
 
 <h2>Google Drive</h2>
-<p>Les deux sauvegardes Drive sont facultatives et s'activent séparément dans les paramètres. Humanpet demande alors l'autorisation <code>drive.file</code> : elle ne voit <strong>que les fichiers qu'elle a créés</strong>, jamais le reste de ton Drive.</p>
+<p>Les deux sauvegardes Drive et la synchro entre appareils sont facultatives et s'activent séparément dans les paramètres. Humanpet demande alors l'autorisation <code>drive.file</code> : elle ne voit <strong>que les fichiers qu'elle a créés</strong>, jamais le reste de ton Drive.</p>
 <ul>
 <li><strong>Dossier « Humanpet »</strong> : ton journal avec ses photos, ses sons et ses villes, tes pas, tes exercices et leurs réglages.</li>
 <li><strong>Dossier « Bouffe »</strong> (l'ancien nom de la page Repas) : tes repas, tes fiches d'aliments, tes objectifs et tes réglages.</li>
 </ul>
 <p>Avec la sauvegarde, le dossier « Humanpet » reçoit aussi un <strong>journal technique</strong> des deux derniers jours, pour comprendre un défaut après coup : ce que l'app a fait, ses erreurs, le modèle du téléphone, les phrases que tu as dictées et ce qu'elle en a compris, la ville relevée. Les clés, les jetons et les adresses mail y sont masqués. Il se lit dans Paramètres → Dépannage, où un interrupteur arrête son envoi. Sans la sauvegarde, il reste sur le téléphone.</p>
-<p>Chacun garde aussi une copie datée par mois. Ces fichiers ne sont pas chiffrés par l'app : qui a accès à ton Drive peut les lire. Ta clé d'API d'IA n'y figure jamais. L'adresse de ton compte Google est seulement affichée dans l'app, pour savoir où va la sauvegarde.</p>
-<p>Ces données ne servent qu'à sauvegarder, à restaurer et, pour le journal technique, à corriger un défaut. Elles ne sont ni transmises à quelqu'un d'autre, ni utilisées pour de la publicité, ni pour entraîner un modèle d'IA. L'usage que Humanpet fait des informations reçues des API Google respecte la <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, y compris ses exigences d'usage limité (<i lang="en">Limited Use</i>).</p>
-<p>Pour arrêter : « Arrêter » ou « Déconnecter » dans la carte Sauvegarde, ou retire l'accès de l'app sur <a href="https://myaccount.google.com/connections">myaccount.google.com</a>. Les fichiers déjà envoyés restent dans ton Drive jusqu'à ce que tu supprimes ces dossiers.</p>
+<p>Avec « Autres appareils », ton journal passe d'un appareil à l'autre (le téléphone, l'app Mac) par un sous-dossier « Synchro » : chaque appareil y dépose son état et ses changements, avec son nom. Ses photos et ses sons passent par le dossier « Humanpet ». Rien ne transite par un autre serveur. Sur le Mac, le journal est rangé dans l'app et l'accès à ton Drive dans le trousseau.</p>
+<p>Chaque sauvegarde garde aussi une copie datée par mois. Ces fichiers ne sont pas chiffrés par l'app : qui a accès à ton Drive peut les lire. Ta clé d'API d'IA n'y figure jamais. L'adresse de ton compte Google est seulement affichée dans l'app, pour savoir où va la sauvegarde.</p>
+<p>Ces données ne servent qu'à sauvegarder, à restaurer, à accorder tes appareils et, pour le journal technique, à corriger un défaut. Elles ne sont ni transmises à quelqu'un d'autre, ni utilisées pour de la publicité, ni pour entraîner un modèle d'IA. L'usage que Humanpet fait des informations reçues des API Google respecte la <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, y compris ses exigences d'usage limité (<i lang="en">Limited Use</i>).</p>
+<p>Pour arrêter : « Arrêter » ou « Déconnecter » dans la carte Sauvegarde, « Arrêter » dans « Autres appareils », ou retire l'accès de l'app sur <a href="https://myaccount.google.com/connections">myaccount.google.com</a>. Les fichiers déjà envoyés restent dans ton Drive jusqu'à ce que tu supprimes ces dossiers.</p>
 
 <h2>Export</h2>
 <p>Les exports (JSON pour les repas, <code>.daylio</code> pour le journal) te laissent choisir où envoyer le fichier, avec le menu de partage d'Android. Ce qu'il devient dépend de l'app que tu choisis.</p>
