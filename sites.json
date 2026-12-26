@@ -230,6 +230,13 @@
       "repo": "grafmik/assetarena",
       "ref": "main",
       "exclude": ["README.md", "scripts"]
+    },
+    {
+      "path": "klecks",
+      "repo": "grafmik/exceptional",
+      "ref": "main",
+      "build": "mkdir site && cp dist/klecks.html site/index.html && cp dist/klecks-musique.js site/",
+      "output": "site"
     }
   ]
 }

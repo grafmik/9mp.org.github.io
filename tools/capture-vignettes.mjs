@@ -222,6 +222,32 @@ const RECETTES = {
     },
   },
 
+  // Klecks : la feuille en plein pli, prise au moment où plusieurs paires vont s'écraser
+  klecks: {
+    dpr: 2, viewport: { width: 1280, height: 800 },
+    async play(h) {
+      await h.until(() => window.klecks);
+      await h.js(() => { const { k } = klecks; k.restart(31); k.U[46] = 8; });      // planche VIII, table mauve
+      await h.wait(5200);
+      await h.js(async () => {
+        const { k, s, view } = klecks, c = document.getElementById("c"), sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+        const live = () => { const o = []; for (let i = 0; i < 44; i++) { const q = 374 + i * 20; if (k.U[q + 18] === 2) o.push({ i, x: k.F[q], y: k.F[q + 1], kind: k.F[q + 3] }); } return o; };
+        const ev = (t, x, y) => c.dispatchEvent(new PointerEvent(t, { pointerId: 7, pointerType: "mouse", button: 0, clientX: view.x + x * view.h, clientY: view.y + y * view.h, bubbles: true }));
+        const best = () => { let top = -9, pick; const b = live(); for (const p of b) for (const q of b) if (p.i !== q.i && p.kind === q.kind && p.x < q.x) { const g = k.probe(p.x, p.y, q.x, q.y), v = (g >> 4) - 3 * (g & 15); if (g >= 0 && v > top) { top = v; pick = [p, q]; } } return [top, pick]; };
+        // quelques plis pour tacher le papier, puis un dernier, tenu à mi-course
+        for (let n = 0; n < 9; n++) {
+          const [, pick] = best(); if (!pick) { await sleep(400); continue; }
+          const [p, q] = pick, last = n === 8, to = last ? 0.40 : 1; ev("pointerdown", p.x, p.y);
+          for (let t = 1; t <= 12; t++) { await sleep(20); ev("pointermove", p.x + (q.x - p.x) * to * t / 12, p.y + (q.y - p.y) * to * t / 12); }
+          await sleep(200); if (last) break; ev("pointerup", q.x, q.y); await sleep(900);
+        }
+      });
+      await h.css("body>*:not(canvas){visibility:hidden!important}");
+      await h.wait(200);
+    },
+    crop: [0.12, 0.12, 0.76, 0.76],
+  },
+
   // la matrice sans un chiffre : les mini-courbes et les teintes de hausse et de baisse
   assetarena: {
     dpr: 2, viewport: { width: 1280, height: 800 },
